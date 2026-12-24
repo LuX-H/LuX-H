@@ -1,5 +1,5 @@
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello~Welcome+to+my+world;%E5%88%9D%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%80%81%E3%81%A9%E3%81%86%E3%81%9E%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1000&width=435&lines=Hello~Welcome+to+my+world%EF%BC%81;%E5%88%9D%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%80%81%E3%81%A9%E3%81%86%E3%81%9E%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99" alt="Typing SVG" /></a>
 </div>
 
 ## Using
